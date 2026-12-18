@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios | ECO PC</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar contenedor">
+
+<a href="index.html" class="logo">
+<img src="img/logo.png" alt="Logo ECO PC">
+ECO PC
+</a>
+
+<button class="menu-btn" onclick="toggleMenu()">☰ Menú</button>
+
+<ul class="menu" id="menu">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a href="servicios.html" class="activo">Servicios</a></li>
+<li><a href="promociones.html">Promociones</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="seccion contenedor">
+
+<div class="seccion-titulo">
+<h2>Servicios técnicos</h2>
+<p>Cuidamos, optimizamos y recuperamos tus equipos informáticos.</p>
+</div>
+
+<div class="grid">
+
+<div class="tarjeta servicio">
+<div class="tarjeta-imagen">
+<img
+src="img/servicio1.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Revisión técnica</h3>
+<p>Diagnóstico general del estado de los componentes y funcionamiento del equipo.</p>
+<div class="precio">$15.00</div>
+<button class="btn" onclick="cotizar('Revisión técnica')">Solicitar</button>
+</div>
+</div>
+
+<div class="tarjeta servicio">
+<div class="tarjeta-imagen">
+<img
+src="img/servicio2.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Limpieza interna</h3>
+<p>Limpieza de componentes, ventiladores y eliminación de polvo acumulado.</p>
+<div class="precio">$20.00</div>
+<button class="btn" onclick="cotizar('Limpieza interna')">Solicitar</button>
+</div>
+</div>
+
+<div class="tarjeta servicio">
+<div class="tarjeta-imagen">
+<img
+src="img/servicio3.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Actualización de hardware</h3>
+<p>Instalación o mejora de memoria RAM y unidades de almacenamiento.</p>
+<div class="precio">$25.00</div>
+<button class="btn" onclick="cotizar('Actualización de hardware')">Solicitar</button>
+</div>
+</div>
+
+<div class="tarjeta servicio">
+<div class="tarjeta-imagen">
+<img
+src="img/servicio4.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Reinstalación del sistema operativo</h3>
+<p>Instalación y configuración de un sistema operativo con licencia válida.</p>
+<div class="precio">$25.00</div>
+<button class="btn" onclick="cotizar('Reinstalación del sistema operativo')">Solicitar</button>
+</div>
+</div>
+
+<div class="tarjeta servicio">
+<div class="tarjeta-imagen">
+<img
+src="img/servicio5.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Mantenimiento preventivo</h3>
+<p>Revisión y optimización general para mejorar el rendimiento del equipo.</p>
+<div class="precio">$30.00</div>
+<button class="btn" onclick="cotizar('Mantenimiento preventivo')">Solicitar</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="contenedor">
+<h2>ECO PC</h2>
+<p>© <span id="anio"></span> ECO PC.</p>
+</div>
+</footer>
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>

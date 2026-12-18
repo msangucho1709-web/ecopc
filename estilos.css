@@ -1,0 +1,1069 @@
+
+/* =====================================================
+   ECO PC | DISEÑO WEB PROFESIONAL
+   Tecnología sostenible y computadoras reacondicionadas
+===================================================== */
+
+
+/* =====================================================
+   1. VARIABLES Y CONFIGURACIÓN GENERAL
+===================================================== */
+
+:root {
+    --blanco: #FFFFFF;
+    --olivo: #E8EDDF;
+    --olivo2: #D7E0CE;
+    --pantano: #263C2D;
+    --verde: #526B4B;
+    --verde-claro: #78916D;
+    --negro: #171A17;
+    --gris: #F5F6F2;
+    --texto: #555D54;
+
+    --sombra: 0 8px 25px rgba(38, 60, 45, 0.08);
+    --sombra-hover: 0 16px 35px rgba(38, 60, 45, 0.15);
+
+    --radio: 14px;
+    --transicion: all .3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--blanco);
+    color: var(--negro);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =====================================================
+   2. ANIMACIONES
+===================================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes aparecerDerecha {
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes aparecerIzquierda {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+/* =====================================================
+   3. ENCABEZADO Y NAVEGACIÓN
+===================================================== */
+
+header {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 12px 0;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.06);
+
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-size: 25px;
+    font-weight: 800;
+
+    color: var(--pantano);
+    letter-spacing: 1px;
+
+    transition: var(--transicion);
+}
+
+.logo:hover {
+    transform: scale(1.03);
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.menu a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--pantano);
+
+    position: relative;
+
+    transition: var(--transicion);
+}
+
+.menu a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--verde);
+
+    transition: width .3s ease;
+}
+
+.menu a:hover,
+.menu a.activo {
+    color: var(--verde);
+}
+
+.menu a:hover::after,
+.menu a.activo::after {
+    width: 100%;
+}
+
+.menu-btn {
+    display: none;
+
+    border: none;
+    background: var(--pantano);
+    color: white;
+
+    padding: 11px 17px;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: var(--transicion);
+}
+
+.menu-btn:hover {
+    background: var(--verde);
+}
+
+
+/* =====================================================
+   4. BOTONES
+===================================================== */
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 27px;
+
+    background: var(--pantano);
+    color: white;
+
+    border-radius: 8px;
+    border: 2px solid var(--pantano);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    text-align: center;
+
+    box-shadow: 0 5px 12px rgba(38, 60, 45, 0.12);
+
+    transition: var(--transicion);
+}
+
+.btn:hover {
+    background: var(--verde);
+    border-color: var(--verde);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 9px 20px rgba(38, 60, 45, 0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-claro {
+    background: transparent;
+    color: var(--pantano);
+
+    box-shadow: none;
+}
+
+.btn-claro:hover {
+    background: var(--pantano);
+    color: white;
+}
+
+
+/* =====================================================
+   5. BANNER PRINCIPAL ECO PC
+===================================================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+
+    /*
+       BANNER MÁS ALTO Y RESPONSIVE
+    */
+
+    min-height: 680px;
+    height: clamp(680px, 52vw, 900px);
+
+    display: flex;
+    align-items: center;
+
+    /*
+       IMAGEN DE FONDO SIN DEFORMACIONES
+    */
+
+    background-image: url("../img/ZBANNERFONDO.png");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    overflow: hidden;
+}
+
+.hero-contenido {
+    display: flex;
+    align-items: center;
+
+    width: 90%;
+    max-width: 1200px;
+
+    min-height: 600px;
+
+    margin: auto;
+}
+
+.hero-texto {
+    width: 45%;
+    max-width: 500px;
+
+    position: relative;
+    z-index: 2;
+
+    animation: aparecerIzquierda .9s ease both;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 4vw, 53px);
+
+    line-height: 1.15;
+
+    color: var(--pantano);
+
+    font-weight: 800;
+
+    letter-spacing: -1.3px;
+
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: var(--texto);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+
+    max-width: 460px;
+}
+
+.hero .btn {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+/* Ocultar la antigua imagen del banner */
+
+.hero-imagen {
+    display: none;
+}
+
+
+/* =====================================================
+   6. TÍTULOS Y SECCIONES
+===================================================== */
+
+.seccion {
+    padding: 85px 0;
+}
+
+.seccion-titulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.seccion-titulo h2 {
+    font-size: clamp(27px, 3vw, 36px);
+
+    color: var(--pantano);
+
+    font-weight: 800;
+
+    margin-bottom: 10px;
+
+    line-height: 1.3;
+}
+
+.seccion-titulo p {
+    color: var(--texto);
+    font-size: 16px;
+}
+
+.seccion-titulo::after {
+    content: "";
+
+    display: block;
+
+    width: 55px;
+    height: 4px;
+
+    background: var(--verde);
+
+    border-radius: 10px;
+
+    margin: 17px auto 0;
+}
+
+.fondo-olivo {
+    background: var(--olivo);
+}
+
+.fondo-gris {
+    background: var(--gris);
+}
+
+
+/* =====================================================
+   7. TARJETAS Y CATÁLOGO
+===================================================== */
+
+.grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 28px;
+}
+
+.tarjeta {
+    background: white;
+
+    border-radius: var(--radio);
+
+    overflow: hidden;
+
+    border: 1px solid #E8ECE5;
+
+    box-shadow: var(--sombra);
+
+    transition: var(--transicion);
+}
+
+.tarjeta:hover {
+    transform: translateY(-9px);
+
+    box-shadow: var(--sombra-hover);
+
+    border-color: var(--olivo2);
+}
+
+.tarjeta-imagen {
+    height: 230px;
+
+    background: var(--olivo);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    border: none;
+
+    color: var(--verde);
+}
+
+.tarjeta-imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+.tarjeta:hover .tarjeta-imagen img {
+    transform: scale(1.06);
+}
+
+.tarjeta-contenido {
+    padding: 25px;
+}
+
+.tarjeta h3 {
+    color: var(--pantano);
+
+    font-size: 19px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    color: var(--texto);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin-bottom: 12px;
+}
+
+.precio {
+    color: var(--verde);
+
+    font-size: 27px;
+
+    font-weight: 800;
+
+    margin: 15px 0;
+}
+
+.tarjeta .btn {
+    margin-top: 8px;
+}
+
+
+/* =====================================================
+   8. SERVICIOS
+===================================================== */
+
+.servicio {
+    text-align: center;
+}
+
+.servicio .tarjeta-imagen {
+    height: 190px;
+}
+
+.servicio h3 {
+    margin: 15px 0;
+}
+
+
+/* =====================================================
+   9. PAQUETES Y PROMOCIONES
+===================================================== */
+
+.paquete {
+    padding: 35px;
+
+    background: white;
+
+    border-radius: var(--radio);
+
+    border: 1px solid var(--olivo2);
+
+    box-shadow: var(--sombra);
+
+    text-align: center;
+
+    transition: var(--transicion);
+}
+
+.paquete:hover {
+    transform: translateY(-7px);
+
+    box-shadow: var(--sombra-hover);
+}
+
+.paquete.destacado {
+    background: var(--pantano);
+    color: white;
+
+    border: 2px solid var(--verde);
+}
+
+.paquete h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.paquete .precio {
+    font-size: 34px;
+}
+
+.paquete.destacado .precio {
+    color: var(--olivo);
+}
+
+.paquete ul {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.paquete li {
+    padding: 10px;
+
+    border-bottom: 1px solid #99999930;
+}
+
+
+/* =====================================================
+   10. FORMULARIOS
+===================================================== */
+
+.formulario {
+    max-width: 750px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: white;
+
+    border-radius: var(--radio);
+
+    box-shadow: var(--sombra);
+
+    border: 1px solid #E8ECE5;
+}
+
+.campo {
+    margin-bottom: 22px;
+}
+
+.campo label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 700;
+
+    color: var(--pantano);
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #D3D8CE;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    color: var(--negro);
+
+    background: #FCFDFC;
+
+    outline: none;
+
+    transition: var(--transicion);
+}
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+    border-color: var(--verde);
+
+    box-shadow: 0 0 0 3px rgba(82, 107, 75, 0.12);
+
+    background: white;
+}
+
+.campo textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+
+/* =====================================================
+   11. SECCIÓN NOSOTROS
+===================================================== */
+
+.nosotros-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 45px;
+
+    align-items: center;
+}
+
+.foto-integrantes {
+    min-height: 300px;
+
+    background: var(--olivo);
+
+    border: none;
+
+    border-radius: var(--radio);
+
+    overflow: hidden;
+
+    box-shadow: var(--sombra);
+}
+
+.foto-integrantes img {
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+
+    transition: transform .5s ease;
+}
+
+.foto-integrantes:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =====================================================
+   12. CONTACTO Y MENSAJES
+===================================================== */
+
+.mensaje {
+    display: none;
+
+    padding: 16px;
+
+    border-radius: 8px;
+
+    margin-top: 18px;
+
+    background: var(--olivo);
+
+    color: var(--pantano);
+
+    font-weight: 600;
+}
+
+.mensaje.visible {
+    display: block;
+
+    animation: aparecer .4s ease;
+}
+
+
+/* =====================================================
+   13. PIE DE PÁGINA
+===================================================== */
+
+footer {
+    background: var(--pantano);
+
+    color: white;
+
+    padding: 50px 0 25px;
+
+    text-align: center;
+}
+
+footer h2 {
+    font-size: 27px;
+
+    font-weight: 800;
+
+    margin-bottom: 12px;
+
+    letter-spacing: 1px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #E5EBDD;
+}
+
+footer a {
+    transition: var(--transicion);
+}
+
+footer a:hover {
+    color: var(--olivo2);
+}
+
+
+/* =====================================================
+   14. EFECTOS Y TRANSICIONES
+===================================================== */
+
+.tarjeta {
+    animation: aparecer .7s ease both;
+}
+
+.btn {
+    transition:
+        background .3s ease,
+        color .3s ease,
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.menu li {
+    transition: transform .3s ease;
+}
+
+.menu li:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   15. RESPONSIVE - TABLETS
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 620px;
+        height: 70vw;
+
+        background-position: center center;
+    }
+
+    .hero-contenido {
+        min-height: 550px;
+    }
+
+    .hero-texto {
+        width: 45%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* =====================================================
+   16. RESPONSIVE - CELULARES
+===================================================== */
+
+@media (max-width: 700px) {
+
+    /* MENÚ */
+
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+
+        position: absolute;
+
+        top: 80px;
+        left: 0;
+
+        width: 100%;
+
+        background: white;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+        padding: 25px 7%;
+
+        box-shadow: 0 8px 15px #00000015;
+    }
+
+    .menu.abierto {
+        display: flex;
+
+        animation: aparecer .3s ease;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+
+    /* BANNER */
+
+    .hero {
+        min-height: 540px;
+        height: 145vw;
+
+        padding: 30px 0;
+
+        /*
+           Mantiene las proporciones de la imagen.
+           La posición prioriza la parte derecha.
+        */
+
+        background-size: cover;
+        background-position: 65% center;
+        background-repeat: no-repeat;
+    }
+
+    .hero-contenido {
+        min-height: 480px;
+
+        align-items: flex-start;
+    }
+
+    .hero-texto {
+        width: 55%;
+
+        max-width: 300px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .hero .btn {
+        padding: 10px 13px;
+
+        font-size: 12px;
+
+        margin-right: 4px;
+        margin-bottom: 8px;
+    }
+
+
+    /* SECCIONES */
+
+    .seccion {
+        padding: 55px 0;
+    }
+
+    .seccion-titulo {
+        margin-bottom: 35px;
+    }
+
+    .seccion-titulo h2 {
+        font-size: 27px;
+    }
+
+    .seccion-titulo p {
+        font-size: 14px;
+    }
+
+
+    /* TARJETAS */
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .tarjeta-imagen {
+        height: 220px;
+    }
+
+    .tarjeta-contenido {
+        padding: 22px;
+    }
+
+
+    /* NOSOTROS */
+
+    .nosotros-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    /* FORMULARIOS */
+
+    .formulario {
+        padding: 23px;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 40px 0 20px;
+    }
+}
+
+
+/* =====================================================
+   17. RESPONSIVE - CELULARES PEQUEÑOS
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .hero {
+        min-height: 500px;
+        height: 155vw;
+    }
+
+    .hero-contenido {
+        min-height: 450px;
+    }
+
+    .hero-texto {
+        width: 58%;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .hero .btn {
+        display: block;
+
+        width: fit-content;
+
+        font-size: 11px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+}
+
+
+/* =====================================================
+   18. ACCESIBILIDAD
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

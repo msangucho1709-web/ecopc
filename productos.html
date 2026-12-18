@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos | ECO PC</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar contenedor">
+
+<a href="index.html" class="logo">
+<img src="img/logo.png" alt="Logo ECO PC">
+ECO PC
+</a>
+
+<button class="menu-btn" onclick="toggleMenu()">☰ Menú</button>
+
+<ul class="menu" id="menu">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="productos.html" class="activo">Productos</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="promociones.html">Promociones</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="seccion contenedor">
+
+<div class="seccion-titulo">
+<h2>Nuestro catálogo</h2>
+<p>Equipos reacondicionados revisados y listos para trabajar.</p>
+</div>
+
+<div class="grid">
+
+<!-- PRODUCTO 1 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto1.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>PC Core i5</h3>
+<p>Computadora de escritorio reacondicionada.</p>
+<p>• Intel Core i5</p>
+<p>• RAM 8 GB</p>
+<p>• SSD 256 GB</p>
+<p>• Sistema operativo instalado</p>
+<div class="precio">$180.00</div>
+<button class="btn" onclick="cotizar('PC Core i5')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 2 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto2.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>PC Core i7</h3>
+<p>Equipo para trabajo y multitarea.</p>
+<p>• Intel Core i7</p>
+<p>• RAM 16 GB</p>
+<p>• SSD 512 GB</p>
+<p>• Gráficos integrados</p>
+<div class="precio">$280.00</div>
+<button class="btn" onclick="cotizar('PC Core i7')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 3 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto3.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Monitor LED 22"</h3>
+<p>Monitor reacondicionado.</p>
+<p>• Pantalla 22 pulgadas</p>
+<p>• Resolución Full HD</p>
+<p>• Entrada HDMI/VGA</p>
+<div class="precio">$65.00</div>
+<button class="btn" onclick="cotizar('Monitor LED 22 pulgadas')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 4 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto4.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>PC Core i3</h3>
+<p>Ideal para actividades básicas.</p>
+<p>• Intel Core i3</p>
+<p>• RAM 8 GB</p>
+<p>• SSD 240 GB</p>
+<div class="precio">$140.00</div>
+<button class="btn" onclick="cotizar('PC Core i3')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 5 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto5.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>PC Core i5 16 GB</h3>
+<p>Equipo para oficina y productividad.</p>
+<p>• Intel Core i5</p>
+<p>• RAM 16 GB</p>
+<p>• SSD 512 GB</p>
+<div class="precio">$220.00</div>
+<button class="btn" onclick="cotizar('PC Core i5 16 GB')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 6 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto6.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Monitor LED 24"</h3>
+<p>Monitor para oficina.</p>
+<p>• Pantalla 24 pulgadas</p>
+<p>• Full HD</p>
+<p>• HDMI y DisplayPort</p>
+<div class="precio">$85.00</div>
+<button class="btn" onclick="cotizar('Monitor LED 24 pulgadas')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 7 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto7.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>CPU Core i5</h3>
+<p>Unidad central reacondicionada.</p>
+<p>• Intel Core i5</p>
+<p>• RAM 8 GB</p>
+<p>• HDD 1 TB</p>
+<div class="precio">$130.00</div>
+<button class="btn" onclick="cotizar('CPU Core i5')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 8 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto8.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Kit teclado y mouse</h3>
+<p>Accesorios para oficina.</p>
+<p>• Teclado USB</p>
+<p>• Mouse óptico USB</p>
+<p>• Conexión alámbrica</p>
+<div class="precio">$15.00</div>
+<button class="btn" onclick="cotizar('Kit teclado y mouse')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 9 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto9.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>Impresora multifunción</h3>
+<p>Equipo usado revisado.</p>
+<p>• Impresión y escaneo</p>
+<p>• Conexión USB</p>
+<p>• Funciones verificadas</p>
+<div class="precio">$75.00</div>
+<button class="btn" onclick="cotizar('Impresora multifunción')">Cotizar</button>
+</div>
+</div>
+
+<!-- PRODUCTO 10 -->
+<div class="tarjeta">
+<div class="tarjeta-imagen">
+<img
+src="img/producto10.png"
+alt="PC Core i5"
+onclick="ampliarImagen(this)"
+style="cursor:zoom-in;">
+</div>
+<div class="tarjeta-contenido">
+<h3>PC Empresarial</h3>
+<p>Equipo para empresas y negocios.</p>
+<p>• Intel Core i7</p>
+<p>• RAM 16 GB</p>
+<p>• SSD 512 GB</p>
+<div class="precio">$320.00</div>
+<button class="btn" onclick="cotizar('PC Empresarial')">Cotizar</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="contenedor">
+<h2>ECO PC</h2>
+<p>© <span id="anio"></span> ECO PC.</p>
+</div>
+</footer>
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>

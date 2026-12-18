@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | ECO PC</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar contenedor">
+
+<a href="index.html" class="logo">
+<img src="img/logo.png" alt="Logo ECO PC">
+ECO PC
+</a>
+
+<button class="menu-btn" onclick="toggleMenu()">☰ Menú</button>
+
+<ul class="menu" id="menu">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="promociones.html">Promociones</a></li>
+<li><a href="contacto.html" class="activo">Contacto</a></li>
+</ul>
+
+</nav>
+</header>
+
+
+<section class="seccion fondo-olivo">
+
+<div class="contenedor">
+
+<div class="seccion-titulo">
+<h2>Contáctanos</h2>
+<p>¿Necesitas una computadora o un servicio técnico? Escríbenos.</p>
+</div>
+
+<form class="formulario" id="formContacto">
+
+<div class="campo">
+<label for="nombre">Nombre completo</label>
+<input type="text" id="nombre"
+placeholder="Ingresa tu nombre"
+required minlength="3">
+</div>
+
+<div class="campo">
+<label for="correo">Correo electrónico</label>
+<input type="email" id="correo"
+placeholder="ejemplo@correo.com"
+required>
+</div>
+
+<div class="campo">
+<label for="telefono">Número de teléfono</label>
+<input type="tel" id="telefono"
+placeholder="0999999999"
+required pattern="[0-9+() -]{7,20}">
+</div>
+
+<div class="campo">
+<label for="asunto">Tipo de solicitud</label>
+
+<select id="asunto" required>
+<option value="">Selecciona una opción</option>
+<option value="Compra de computadora">Compra de computadora</option>
+<option value="Equipos de oficina">Equipos de oficina</option>
+<option value="Servicio técnico">Servicio técnico</option>
+<option value="Paquetes comerciales">Paquetes comerciales</option>
+<option value="Información general">Información general</option>
+</select>
+
+</div>
+
+<div class="campo">
+<label for="mensaje">Mensaje</label>
+<textarea id="mensaje"
+placeholder="Escribe aquí tu consulta..."
+required minlength="10"></textarea>
+</div>
+
+<button type="submit" class="btn">
+Enviar solicitud
+</button>
+
+<div class="mensaje" id="resultado"></div>
+
+</form>
+
+</div>
+
+</section>
+
+
+<section class="seccion contenedor">
+
+<div class="seccion-titulo">
+<h2>Información de contacto</h2>
+<p>Estamos listos para ayudarte.</p>
+</div>
+
+<div class="grid">
+
+<div class="tarjeta tarjeta-contenido">
+<h3>📱 Teléfono</h3>
+<p>0999999999</p>
+</div>
+
+<div class="tarjeta tarjeta-contenido">
+<h3>✉ Correo</h3>
+<p>ecopc@gmail.com</p>
+</div>
+
+<div class="tarjeta tarjeta-contenido">
+<h3>📍 Ubicación</h3>
+<p>Guayaquil, Ecuador.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<div class="contenedor">
+<h2>ECO PC</h2>
+<p>Tecnología responsable, oportunidades para todos.</p>
+<p>© <span id="anio"></span> ECO PC.</p>
+</div>
+</footer>
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>

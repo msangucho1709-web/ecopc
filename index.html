@@ -1,0 +1,306 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ECO PC | Computadoras Reacondicionadas</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<!-- =================================
+     ENCABEZADO Y MENÚ
+================================= -->
+
+<header>
+    <nav class="navbar contenedor">
+
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo ECO PC">
+            ECO PC
+        </a>
+
+        <button class="menu-btn" onclick="toggleMenu()">
+            ☰ Menú
+        </button>
+
+        <ul class="menu" id="menu">
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="promociones.html">Promociones</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- =================================
+     BANNER PRINCIPAL
+================================= -->
+
+<section class="hero">
+
+    <div class="contenedor hero-contenido">
+
+        <div class="hero-texto">
+
+            <h1>
+                Tecnología inteligente,
+                precios conscientes.
+            </h1>
+
+            <p>
+                En ECO PC encontrarás computadoras reacondicionadas
+                de calidad, equipos de oficina y soluciones tecnológicas
+                al alcance de tu presupuesto.
+            </p>
+
+            <a href="productos.html" class="btn">
+                Ver productos
+            </a>
+
+            <a href="contacto.html" class="btn btn-claro">
+                Cotizar ahora
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     ¿POR QUÉ ELEGIR ECO PC?
+================================= -->
+
+<section class="seccion contenedor">
+
+    <div class="seccion-titulo">
+        <h2>¿Por qué elegir ECO PC?</h2>
+        <p>Una segunda oportunidad para la tecnología.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="tarjeta">
+            <div class="tarjeta-contenido">
+                <h3>♻ Tecnología sostenible</h3>
+                <p>Promovemos la reutilización de equipos tecnológicos.</p>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-contenido">
+                <h3>✓ Calidad garantizada</h3>
+                <p>Revisamos y acondicionamos nuestros equipos.</p>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-contenido">
+                <h3>⌂ Precios accesibles</h3>
+                <p>Soluciones tecnológicas para diferentes presupuestos.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     PRODUCTOS DESTACADOS
+================================= -->
+
+<section class="seccion fondo-olivo">
+
+    <div class="contenedor">
+
+        <div class="seccion-titulo">
+            <h2>Productos destacados</h2>
+            <p>Encuentra tecnología para trabajar, estudiar y emprender.</p>
+        </div>
+
+        <div class="grid">
+
+            <div class="tarjeta">
+
+                <div class="tarjeta-imagen">
+                    <img src="img/producto1.png" alt="Computadora de escritorio">
+                </div>
+
+                <div class="tarjeta-contenido">
+                    <h3>PC de escritorio Core i5</h3>
+                    <p>8 GB RAM, SSD 256 GB.</p>
+                    <div class="precio">$180</div>
+
+                    <button class="btn" onclick="cotizar('PC Core i5')">
+                        Cotizar
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <div class="tarjeta-imagen">
+                    <img src="img/producto2.png" alt="Computadora Core i7">
+                </div>
+
+                <div class="tarjeta-contenido">
+                    <h3>PC de escritorio Core i7</h3>
+                    <p>16 GB RAM, SSD 512 GB.</p>
+                    <div class="precio">$280</div>
+
+                    <button class="btn" onclick="cotizar('PC Core i7')">
+                        Cotizar
+                    </button>
+                </div>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <div class="tarjeta-imagen">
+                    <img src="img/producto3.png" alt="Monitor">
+                </div>
+
+                <div class="tarjeta-contenido">
+                    <h3>Monitor LED 22 pulgadas</h3>
+                    <p>Resolución Full HD.</p>
+                    <div class="precio">$65</div>
+
+                    <button class="btn" onclick="cotizar('Monitor LED 22 pulgadas')">
+                        Cotizar
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <br><br>
+
+        <center>
+            <a href="productos.html" class="btn">
+                Ver catálogo completo
+            </a>
+        </center>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     NUESTROS SERVICIOS
+================================= -->
+
+<section class="seccion contenedor">
+
+    <div class="seccion-titulo">
+        <h2>Nuestros servicios</h2>
+        <p>Soluciones para mantener tus equipos en óptimas condiciones.</p>
+    </div>
+
+    <div class="grid">
+
+        <div class="tarjeta tarjeta-contenido">
+            <h3>Revisión técnica</h3>
+            <p>Diagnóstico y evaluación de computadoras.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-contenido">
+            <h3>Limpieza interna</h3>
+            <p>Mantenimiento preventivo de componentes.</p>
+        </div>
+
+        <div class="tarjeta tarjeta-contenido">
+            <h3>Actualización de equipos</h3>
+            <p>Mejoramos el rendimiento de tu computadora.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     VISOR DE GALERÍA DE IMÁGENES
+================================= -->
+
+<div id="visorImagen"
+     style="display:none;
+     position:fixed;
+     inset:0;
+     background:#000000dd;
+     z-index:2000;
+     justify-content:center;
+     align-items:center;
+     padding:20px;"
+     onclick="cerrarGaleria()">
+
+    <span style="position:absolute;
+    top:20px;
+    right:30px;
+    color:white;
+    font-size:35px;
+    cursor:pointer;">
+        ×
+    </span>
+
+    <img id="imagenGrande"
+         alt="Imagen ampliada"
+         style="max-width:90%;
+         max-height:85%;
+         object-fit:contain;
+         border-radius:10px;">
+
+</div>
+
+
+<!-- =================================
+     PIE DE PÁGINA
+================================= -->
+
+<footer>
+
+    <div class="contenedor">
+
+        <h2>ECO PC</h2>
+
+        <p>Tecnología responsable, oportunidades para todos.</p>
+
+        <p>
+            © <span id="anio"></span>
+            ECO PC. Todos los derechos reservados.
+        </p>
+
+        <p>
+            <a href="contacto.html">Contáctanos</a>
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =================================
+     JAVASCRIPT
+================================= -->
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>

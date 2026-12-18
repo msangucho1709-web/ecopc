@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promociones | ECO PC</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar contenedor">
+
+<a href="index.html" class="logo">
+<img src="img/logo.png" alt="Logo ECO PC">
+ECO PC
+</a>
+
+<button class="menu-btn" onclick="toggleMenu()">☰ Menú</button>
+
+<ul class="menu" id="menu">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="productos.html">Productos</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="promociones.html" class="activo">Promociones</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="seccion fondo-olivo">
+
+<div class="contenedor">
+
+<div class="seccion-titulo">
+<h2>Paquetes comerciales</h2>
+<p>Soluciones tecnológicas para cada necesidad.</p>
+</div>
+
+<div class="grid">
+
+<!-- BÁSICO -->
+
+<div class="paquete">
+
+<h3>Paquete Básico</h3>
+
+<div class="precio">$195</div>
+
+<p>Ideal para estudiantes y uso personal.</p>
+
+<ul>
+<li>PC Core i5 reacondicionada</li>
+<li>8 GB de memoria RAM</li>
+<li>SSD de 256 GB</li>
+<li>Revisión técnica</li>
+<li>Garantía comercial de 30 días</li>
+</ul>
+
+<button class="btn"
+onclick="seleccionarPaquete('Básico')">
+Elegir paquete
+</button>
+
+</div>
+
+<!-- PROFESIONAL -->
+
+<div class="paquete destacado">
+
+<h3>Paquete Profesional</h3>
+
+<div class="precio">$285</div>
+
+<p>Para profesionales y pequeños negocios.</p>
+
+<ul>
+<li>PC Core i5</li>
+<li>16 GB de memoria RAM</li>
+<li>SSD de 512 GB</li>
+<li>Monitor LED de 22 pulgadas</li>
+<li>Revisión y limpieza técnica</li>
+</ul>
+
+<button class="btn btn-claro"
+onclick="seleccionarPaquete('Profesional')">
+Elegir paquete
+</button>
+
+</div>
+
+<!-- EMPRESARIAL -->
+
+<div class="paquete">
+
+<h3>Paquete Empresarial</h3>
+
+<div class="precio">$390</div>
+
+<p>Para oficinas y empresas.</p>
+
+<ul>
+<li>PC Core i7</li>
+<li>16 GB de memoria RAM</li>
+<li>SSD de 512 GB</li>
+<li>Monitor LED de 24 pulgadas</li>
+<li>Mantenimiento preventivo</li>
+<li>Asesoría técnica</li>
+</ul>
+
+<button class="btn"
+onclick="seleccionarPaquete('Empresarial')">
+Elegir paquete
+</button>
+
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="seccion contenedor">
+
+<div class="seccion-titulo">
+<h2>Promociones especiales</h2>
+<p>Aprovecha nuestras ofertas.</p>
+</div>
+
+<div class="grid">
+
+<div class="tarjeta tarjeta-contenido">
+<h3>♻ Descuento ecológico</h3>
+<p>10% de descuento en servicios de mantenimiento preventivo.</p>
+<div class="precio">10% OFF</div>
+<button class="btn"
+onclick="mostrarPromocion('Descuento ecológico del 10%')">
+Aprovechar
+</button>
+</div>
+
+<div class="tarjeta tarjeta-contenido">
+<h3>Combo oficina</h3>
+<p>Compra una computadora y recibe un kit de teclado y mouse con precio especial.</p>
+<div class="precio">$15</div>
+<button class="btn"
+onclick="mostrarPromocion('Combo oficina')">
+Aprovechar
+</button>
+</div>
+
+<div class="tarjeta tarjeta-contenido">
+<h3>Mantenimiento especial</h3>
+<p>Contrata limpieza interna y revisión técnica en un solo paquete.</p>
+<div class="precio">$30</div>
+<button class="btn"
+onclick="mostrarPromocion('Combo mantenimiento')">
+Aprovechar
+</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+<div class="contenedor">
+<h2>ECO PC</h2>
+<p>© <span id="anio"></span> ECO PC.</p>
+</div>
+</footer>
+
+<script src="js/funciones.js"></script>
+
+</body>
+</html>
